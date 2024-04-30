@@ -1,4 +1,4 @@
-Please familiarize yourself with the projects below and select a project that aligns with your skills and interests before applying. This project will be the focus of your work within the program.
+Please familiarize yourself with the projects below and select a project that aligns with your skills and interests before applying. Your chosen project will be the focus of your work within the program.
 
 The topic of this year’s program is “New Beginnings”, focusing on supporting projects that will enhance and solidify the Processing and p5.js ecosystem and help lay strong foundations for their future. 
 
