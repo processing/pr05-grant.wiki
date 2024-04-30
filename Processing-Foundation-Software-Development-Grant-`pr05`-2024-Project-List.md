@@ -90,8 +90,6 @@ The p5.js Friendly Error System (FES) enhances the development and debugging exp
 **Desired Skills:**
 - Strong experience with JavaScript, p5.js, and GitHub Workflows.
 
-**Mentor/Advisor:** Kenneth Lim, Dave Pagurek
-
 ## Upgrade CodeMirror to Version 6 in the p5.js Editor
 
 **Description:**
