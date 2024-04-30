@@ -119,8 +119,8 @@ If you have a unique project idea that aligns with the objectives of the `pr05` 
 
 Your proposal should be comprehensive, addressing the rationale behind your project, how it strengthens the foundations of the Processing and p5.js ecosystems, technical requirements and any anticipated challenges. This will help the selection committee to effectively evaluate the proposal's feasibility and potential impact compared to the existing project list. 
 
-**Wilcard Proposal Requirements:**
-- **Objectives:** Clearly define what your project aims to achieve.
+**Wildcard Proposal Requirements:**
+- **Relevance:** Demonstrate how your project will strengthen the foundations of Processing and/or p5.js
 - **Expected Outcomes:** Outline the specific results you aim to achieve by the program’s end.
 - **Implementation Plan:** Provide a detailed approach for how you intend to execute the project.
 - **Alignment:** Explain how your project aligns with the broader goals of the Processing Foundation.
