@@ -1,3 +1,7 @@
+The topic of this year’s program is “New Beginnings”, focusing on supporting projects that will enhance and solidify the Processing and p5.js ecosystem and help lay strong foundations for their future. 
+
+# Project List
+
 ## Simplify the Workflow for Processing Libraries, Tools, and Modes
 
 **Description:**
@@ -107,13 +111,13 @@ Upgrade the CodeMirror component in the p5.js Editor from Version 5 to Version 6
 - [Prototype branch for Codemirror 6](https://github.com/processing/p5.js-web-editor/tree/feature/codemirror-6-prototype)
 - [Draft pull request](https://github.com/processing/p5.js-web-editor/pull/2367) _(Note: it will be up to the grant recipient to decide whether to continue directly with the existing draft pull request and prototype branch, or to start fresh and reference the previous work.)_
 
-## Wildcard Project Proposals
+# Wildcard Project Proposals
 
 If you have a unique project idea that aligns with the objectives of the `pr05` program, you're also invited to submit a proposal. While we will prioritize the projects already listed above, exceptional wildcard proposals that clearly demonstrate alignment with our goals are welcome. However, be aware that there is no guarantee a wildcard proposal will be selected for this year’s cohort, as our focus remains on the existing project list.
 
 Your proposal should be comprehensive, addressing the rationale behind your project, how it strengthens the foundations of the Processing and p5.js ecosystems, technical requirements and any anticipated challenges. This will help the selection committee to effectively evaluate the proposal's feasibility and potential impact compared to the existing project list. 
 
-**Wilcard Proposal Requirements:**
+## Wilcard Proposal Requirements
 - **Objectives:** Clearly define what your project aims to achieve.
 - **Expected Outcomes:** Outline the specific results you aim to achieve by the program’s end.
 - **Implementation Plan:** Provide a detailed approach for how you intend to execute the project.
