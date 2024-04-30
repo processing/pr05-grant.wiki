@@ -105,7 +105,7 @@ Upgrade the CodeMirror component in the p5.js Editor from Version 5 to Version 6
 **Prior Work and Recommended Reading:**
 - [GitHub issue: "Update codemirror to version 6"](https://github.com/processing/p5.js-web-editor/issues/2081)
 - [Prototype branch for Codemirror 6](https://github.com/processing/p5.js-web-editor/tree/feature/codemirror-6-prototype)
-- [Draft pull request](https://github.com/processing/p5.js-web-editor/pull/2367)
+- [Draft pull request](https://github.com/processing/p5.js-web-editor/pull/2367) _(Note: it will be up to the grant recipient to decide whether to continue directly with the existing draft pull request and prototype branch, or to start fresh and reference the previous work.)_
 
 ## Wildcard Project Proposals
 
