@@ -15,7 +15,7 @@ In 2024, the `pr05` Processing Foundation Software Development Grant runs from J
 Yes, the `pr05` Processing Foundation Software Development Grant is open to applicants worldwide. We encourage individuals from diverse regions and backgrounds to apply. All meetings will be held online and we will work to find times that best accommodate fellows.
 
 ## Can we apply as a collective?
-No, the `pr05` grant is designed to support individual software developers.
+Unfortunately no, the `pr05` grant is only designed to support individual software developers.
 
 ## Should I apply?
 Absolutely! If you are interested in contributing to the Processing and p5.js ecosystems, we encourage you to apply. We are unable to provide personalized guidance on individual applications, but we welcome all who are motivated to participate.
