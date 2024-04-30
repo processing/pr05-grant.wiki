@@ -78,6 +78,8 @@ Develop an evolutionary prototype of a desktop editor for Processing that suppor
 **Description:**
 The p5.js Friendly Error System (FES) enhances the development and debugging experience in p5.js with simplified error messages. With the upcoming p5.js 2.0 release, significant updates are required to align FES with the new system architecture. This project presents an opportunity for applicants to make a meaningful impact on a critical component of p5.js, which is particularly beneficial for new coders and enhances the experience for millions of users.
 
+For a more detailed description of the project click [here](https://github.com/processing/pr05-grant/wiki/Revamp-the-Friendly-Error-System-(FES)-for-p5.js-2.0-(detailed-description)).
+
 **Expected Outcomes:**
 - Revamp FES and merge the code into the p5.js 2.0 GitHub branch.
 - Develop a new detection method for accidentally overridden p5.js functions and constants.
