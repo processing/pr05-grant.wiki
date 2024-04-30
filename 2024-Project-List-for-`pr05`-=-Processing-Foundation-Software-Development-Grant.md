@@ -121,4 +121,4 @@ Your proposal should be comprehensive, addressing the rationale behind your proj
 - **Skills:** Specify the skills necessary for the project, and why you are the right person to take this on.
 - **Mentor Suggestion:** Optionally, suggest a potential mentor who could guide your project.
 
-Make sure your wildcard proposal is complete and satisfies the requirements. Incomplete proposals will not be reviewed. 
+Make sure your wildcard proposal is complete and satisfies the requirements above. Incomplete proposals will not be reviewed. 
