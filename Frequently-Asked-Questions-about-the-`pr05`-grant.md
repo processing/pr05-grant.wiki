@@ -1,5 +1,5 @@
 ## Who can apply for the `pr05` grant?
-The `pr05` grant is open to early to mid-career coders, developers, or software engineers, interested in professional mentorship and the opportunity to collaborate and learn within a cohort of like-minded developers. We welcome applicants from all backgrounds, regardless of geographical location.
+The `pr05` grant is open to early to mid-career coders, developers, or software engineers, interested in professional mentorship and the opportunity to collaborate and learn within a cohort of like-minded peers. We welcome applicants from all backgrounds, regardless of geographical location.
 
 ## How do I apply for the `pr05` Grant?
 To apply for the `pr05` Grant, please visit the Processing Foundation website and complete the online application form linked on our Grants page. Be sure to submit your application before the deadline, **May 31st, 2024, 11:59 PM EST**.
