@@ -45,7 +45,7 @@ This project will focus on developing an official Visual Studio Code (VSCode) ex
 - [Luke Zhang's Processing VSCode plugin forked from Avin Zarlez' earlier plugin](https://github.com/Luke-zhang-04/processing-vscode)
 - [Processing Language Server VSCode by kgtkr](https://github.com/kgtkr/processing-language-server-vscode)
 - [LS4PDE by Thanh aka pr1metine](https://github.com/pr1metine/ls4pde)
-- LSP implementation in Processing 4, these contibutions by Efratror for [Declaration Support](https://github.com/Efratror/processing4/commit/14e070213dac3d028fbf7e71a7514e6d1560bc16) and [Reference Support](https://github.com/benfry/processing4/commit/14e070213dac3d028fbf7e71a7514e6d1560bc16).
+- These contibutions by Efratror for LSP [Declaration Support](https://github.com/Efratror/processing4/commit/14e070213dac3d028fbf7e71a7514e6d1560bc16) and [Reference Support](https://github.com/benfry/processing4/commit/14e070213dac3d028fbf7e71a7514e6d1560bc16) in Processing 4.
 
 
 ## Friendly and Collaborative Desktop Editor 
