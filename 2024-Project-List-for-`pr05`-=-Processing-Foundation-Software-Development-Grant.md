@@ -1,4 +1,4 @@
-## Improve the Contributions Submission Process in Processing
+## Simplify the Workflow for Processing Libraries, Tools, and Modes
 
 **Description:**
 This project aims to improve the developer experience for libraries, tools, and mode contributors. The current system for submitting contributions and updating the contributions list is cumbersome and error-prone. Your work will automate the process and improve the quality of life for other developers, making Processing contributions more inviting to new contributors.
@@ -18,7 +18,7 @@ This project aims to improve the developer experience for libraries, tools, and 
 - Experience with JavaScript, HTML, CSS.
 - UI/UX design skills are a plus.
 
-## Processing VSCode Extension
+## Create an Official Processing VSCode Extension
 
 **Description:**
 This project will focus on developing an official Visual Studio Code (VSCode) extension for Processing. Building on the initial Language Server Protocol (LSP) integration in releases 4.1 and 4.3 of Processing. The development of this VSCode extension serves to complement the Processing Development Environment (PDE), providing a more feature-rich alternative thanks to the built-in capabilities of VSCode.
@@ -48,7 +48,7 @@ This project will focus on developing an official Visual Studio Code (VSCode) ex
 - These contibutions by Efratror for LSP [Declaration Support](https://github.com/Efratror/processing4/commit/14e070213dac3d028fbf7e71a7514e6d1560bc16) and [Reference Support](https://github.com/benfry/processing4/commit/14e070213dac3d028fbf7e71a7514e6d1560bc16) in Processing 4.
 
 
-## Processing Collaborative Desktop Editor Prototype
+## Prototype a Collaborative Desktop Editor for Processing
 
 **Description:**
 Develop an evolutionary prototype of a desktop editor for Processing that supports collaborative editing, aimed at teaching and facilitating creative coding, focusing on simplicity and accessibility for beginners. This project requires development from the ground up, presenting a unique opportunity for a developer to contribute to a tool that could significantly influence how programming is taught in creative and educational contexts.
@@ -67,7 +67,7 @@ Develop an evolutionary prototype of a desktop editor for Processing that suppor
 - Basic testing and debugging skills.
 - Prior experience with CodeMirror is a plus.
 
-## Revamp Friendly Error System (FES) for p5.js 2.0
+## Revamp the Friendly Error System (FES) for p5.js 2.0
 
 **Description:**
 The p5.js Friendly Error System (FES) enhances the development and debugging experience in p5.js with simplified error messages. With the upcoming p5.js 2.0 release, significant updates are required to align FES with the new system architecture. This project presents an opportunity for applicants to make a meaningful impact on a critical component of p5.js, which is particularly beneficial for new coders and enhances the experience for millions of users.
@@ -90,7 +90,7 @@ The p5.js Friendly Error System (FES) enhances the development and debugging exp
 **Desired Skills:**
 - Strong experience with JavaScript, p5.js, and GitHub Workflows.
 
-## Upgrade CodeMirror to Version 6 in the p5.js Editor
+## Upgrade CodeMirror to Version 6 for the p5.js Editor
 
 **Description:**
 Upgrade the CodeMirror component in the p5.js Editor from Version 5 to Version 6, implementing many enhanced features for accessibility, mobile support, internationalization, and other editor features. This may require refactoring related components.
