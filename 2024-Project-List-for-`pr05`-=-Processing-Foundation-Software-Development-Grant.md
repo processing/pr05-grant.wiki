@@ -106,3 +106,19 @@ Upgrade the CodeMirror component in the p5.js Editor from Version 5 to Version 6
 - [GitHub issue: "Update codemirror to version 6"](https://github.com/processing/p5.js-web-editor/issues/2081)
 - [Prototype branch for Codemirror 6](https://github.com/processing/p5.js-web-editor/tree/feature/codemirror-6-prototype)
 - [Draft pull request](https://github.com/processing/p5.js-web-editor/pull/2367)
+
+## Wildcard Project Proposals
+
+If you have a unique project idea that aligns with the Processing Foundation's mission, you're also invited to submit a proposal. While we will prioritize the projects already listed above, exceptional wildcard proposals that clearly demonstrate alignment with our goals are welcome. However, be aware that there is no guarantee a wildcard proposal will be selected for this year’s cohort, as our focus remains on the existing project list.
+
+Your proposal should be comprehensive, addressing the rationale behind your project, how it fits within the existing Processing or p5.js ecosystems, technical requirements and any anticipated challenges. This will help the selection committee to effectively evaluate the proposal's feasibility and potential impact compared to the existing project list. 
+
+**Proposal Requirements:**
+- **Objectives:** Clearly define what your project aims to achieve.
+- **Expected Outcomes:** Outline the specific results you aim to achieve by the program’s end.
+- **Implementation Plan:** Provide a detailed approach for how you intend to execute the project.
+- **Alignment:** Explain how your project aligns with the broader goals of the Processing Foundation.
+- **Skills:** Specify the skills necessary for the project, and why you are the right person to take this on.
+- **Mentor Suggestion:** Optionally, suggest a potential mentor who could guide your project.
+
+Make sure your wildcard proposal is complete and satisfies the requirements. Incomplete proposals will not be reviewed. 
