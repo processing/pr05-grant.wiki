@@ -41,10 +41,10 @@ This project will focus on developing an official Visual Studio Code (VSCode) ex
 - Experience with Visual Studio Code extension development is a plus.
 
 **Prior Work and Recommended Reading:**
-- [Processing Language Server (LS4P) by Efratror based on earlier work by Syam Sundar Kirubakaran](https://github.com/Efratror/LS4P)
-- [Luke Zhang's Processing VSCode plugin forked from Avin Zarlez' earlier plugin](https://github.com/Luke-zhang-04/processing-vscode)
-- [Processing Language Server VSCode by kgtkr](https://github.com/kgtkr/processing-language-server-vscode)
-- [LS4PDE by Thanh aka pr1metine](https://github.com/pr1metine/ls4pde)
+- [Processing Language Server](https://github.com/Efratror/LS4P) (LS4P) by Efratror based on earlier work by Syam Sundar Kirubakaran
+- Luke Zhang's [Processing VSCode plugin](https://github.com/Luke-zhang-04/processing-vscode) forked from Avin Zarlez' earlier plugin
+- [Processing Language Server VSCode](https://github.com/kgtkr/processing-language-server-vscode) by kgtkr
+- [LS4PDE](https://github.com/pr1metine/ls4pde) by Thanh aka pr1metine
 - These contibutions by Efratror for LSP [Declaration Support](https://github.com/Efratror/processing4/commit/14e070213dac3d028fbf7e71a7514e6d1560bc16) and [Reference Support](https://github.com/benfry/processing4/commit/14e070213dac3d028fbf7e71a7514e6d1560bc16) in Processing 4.
 
 
