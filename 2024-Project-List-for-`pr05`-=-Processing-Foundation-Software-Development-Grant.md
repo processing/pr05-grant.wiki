@@ -48,7 +48,7 @@ This project will focus on developing an official Visual Studio Code (VSCode) ex
 - These contibutions by Efratror for LSP [Declaration Support](https://github.com/Efratror/processing4/commit/14e070213dac3d028fbf7e71a7514e6d1560bc16) and [Reference Support](https://github.com/benfry/processing4/commit/14e070213dac3d028fbf7e71a7514e6d1560bc16) in Processing 4.
 
 
-## Friendly and Collaborative Desktop Editor 
+## Processing Collaborative Desktop Editor Prototype
 
 **Description:**
 Develop an evolutionary prototype of a desktop editor for Processing that supports collaborative editing, aimed at teaching and facilitating creative coding, focusing on simplicity and accessibility for beginners. This project requires development from the ground up, presenting a unique opportunity for a developer to contribute to a tool that could significantly influence how programming is taught in creative and educational contexts.
