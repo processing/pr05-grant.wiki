@@ -2,7 +2,7 @@
 The `pr05` grant is open to early to mid-career coders, developers, or software engineers, interested in professional mentorship and the opportunity to collaborate and learn within a cohort of like-minded peers. We welcome applicants from all backgrounds, regardless of geographical location.
 
 ## How do I apply for the `pr05` Grant?
-To apply for the `pr05` Grant, please visit the Processing Foundation website and complete the online application form linked on our Grants page. Be sure to submit your application before the deadline, **May 31st, 2024, 11:59 PM EST**.
+To apply for the `pr05` Grant, please visit the [Application Form](https://pr05.formstack.com/forms/pr05_grant). Be sure to send your application before the deadline, **May 31st, 2024, 11:59 PM EST**.
 
 ## What is the selection process for the `pr05` grant?
 The selection process for the Fellowship Program is based on a thorough review of all applications by the Processing Foundation team and a panel of external reviewers. The evaluation is based on the applicant's proposed project, its alignment with the Foundation's mission, and its potential impact on the community. There will be Semi-Finalist interviews where the top 16 applicants will be invited for a short interview the week of June 17th. 
@@ -21,6 +21,8 @@ Unfortunately no, the `pr05` grant is only designed to support individual softwa
 
 ## Should I apply?
 Absolutely! If you are interested in contributing to the Processing and p5.js ecosystems, we encourage you to apply. We are unable to provide personalized guidance on individual applications, but we welcome all who are motivated to participate.
+
+👉 ✨ [APPLY HERE](https://pr05.formstack.com/forms/pr05_grant) ✨ 👈
 
 ## I still have more questions!
 We welcome any questions you may have at grant@processingfoundation.org. 
