@@ -1,10 +1,10 @@
-Please familiarize yourself with the projects below and select a project that aligns with your skills and interests before applying. Your chosen project will be the focus of your work within the program.
+Please familiarize yourself with the projects below, and select a project that aligns with your skills and interests before applying. Your chosen project will be the focus of your work within the program.
 
 The topic of this year’s program is “New Beginnings”, focusing on supporting projects that will enhance and solidify the Processing and p5.js ecosystem and help lay strong foundations for their future. 
 
-Please see this page and our [README](https://github.com/processing/pr05-grant?tab=readme-ov-file), then 👉 ✨ [APPLY HERE](https://pr05.formstack.com/forms/pr05_grant) ✨ 👈
+👉 ✨ [APPLY HERE](https://pr05.formstack.com/forms/pr05_grant) ✨ 👈
 
-For any questions, consult our [Frequently Asked Questions](https://github.com/processing/pr05-grant/wiki/Frequently-Asked-Questions) page.
+For any questions, consult our see our [README](https://github.com/processing/pr05-grant?tab=readme-ov-file) and [Frequently Asked Questions](https://github.com/processing/pr05-grant/wiki/Frequently-Asked-Questions) pages.
 
 # Project List
 
