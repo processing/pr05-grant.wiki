@@ -60,11 +60,13 @@ This project will focus on developing an official Visual Studio Code (VSCode) ex
 
 ## 🅿️ Prototype a Collaborative Desktop Editor for Processing
 
+_Edited May 13th to add Recommended Reading section._
+
 **Description:**
 Develop an evolutionary prototype of a desktop editor for Processing that supports collaborative editing, aimed at teaching and facilitating creative coding, focusing on simplicity and accessibility for beginners. This project requires development from the ground up, presenting a unique opportunity for a developer to contribute to a tool that could significantly influence how programming is taught in creative and educational contexts.
 
 **Expected Outcomes:**
-- Create a basic Electron application that can load, edit, and run Processing sketches.
+- Create a basic Electron application that can load, edit, and run Processing (Java) sketches.
 - Integrate collaborative editing functionalities using CodeMirror.
 - Develop a simple user interface for starting new sketches, creating/joining sessions, and viewing changes in real time.
 - Implement a presence feature to render remote selection ranges and cursors and shared undo/redo.
@@ -76,6 +78,9 @@ Develop an evolutionary prototype of a desktop editor for Processing that suppor
 - Experience with UI/UX design.
 - Basic testing and debugging skills.
 - Prior experience with CodeMirror is a plus.
+
+**Prior Work and Recommended Reading:**
+- [About the Challenges of Modernizing the Processing Editor](https://github.com/benfry/processing4/blob/main/CONTRIBUTING.md#editor)
 
 ## 🌸 Revamp the Friendly Error System (FES) for p5.js 2.0
 
