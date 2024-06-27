@@ -2,8 +2,6 @@ Please familiarize yourself with the projects below, and select a project that a
 
 The topic of this year’s program is “New Beginnings”, focusing on supporting projects that will enhance and solidify the Processing and p5.js ecosystem and help lay strong foundations for their future. 
 
-👉 ✨ [APPLY HERE](https://pr05.formstack.com/forms/pr05_grant) ✨ 👈
-
 For any questions, consult our see our [README](https://github.com/processing/pr05-grant?tab=readme-ov-file) and [Frequently Asked Questions](https://github.com/processing/pr05-grant/wiki/Frequently-Asked-Questions) pages.
 
 # Project List
