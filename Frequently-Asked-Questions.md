@@ -10,7 +10,7 @@ Consider [joining our mailing list](https://processingfoundation.myflodesk.com/n
 ~~To apply for the `pr05` Grant, please visit the [Application Form](). Be sure to send your application before the deadline, **May 31st, 2024, 11:59 PM EST**.~~
 
 ## What is the selection process for the `pr05` grant?
-The selection process for the `pr05` Program is based on a thorough review of all applications by the Processing Foundation team and a panel of external reviewers. The evaluation is based on the applicant's proposed project, its alignment with the Foundation's mission, and its potential impact on the community. There will be Semi-Finalist interviews where the top 16 applicants will be invited for a short interview the week of June 17th. 
+The selection process for the `pr05` Program is based on a thorough review of all applications by the Processing Foundation team and a panel of external reviewers. The evaluation is mainly based on project understanding, proposed approach, and relevant experience. After screening of the proposal, a short list of finalists will be invited to a video interview. See this year's timeline for specific dates.
 
 ## What benefits do grantees receive?
 Grant recipients receive a $10,000 USD stipend, mentorship, and public-facing opportunities to showcase their work. They also gain access to the Processing Foundation's network of developers, artists, designers, activists, educators, engineers, researchers, and collectives to collaborate and exchange during and after the completion of their project.
