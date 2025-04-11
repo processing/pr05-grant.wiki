@@ -3,9 +3,11 @@ The `pr05` grant is open to early to mid-career coders, developers, or software 
 
 ## How do I apply for the `pr05` Grant?
 
-Information about currently running grants at the Processing Foundation can be found at https://processingfoundation.org/grants
+Information about currently running grants at the Processing Foundation can be found at the following address:
 
-Consider [joining our mailing list](https://processingfoundation.myflodesk.com/newslettersubscription) to be informed of future opportunities.
+https://processingfoundation.org/grants
+
+Also consider [joining our mailing list](https://processingfoundation.myflodesk.com/newslettersubscription) to be informed of future opportunities.
 
 ## What is the selection process for the `pr05` grant?
 The selection process for the `pr05` Program is based on a thorough review of all applications by the Processing Foundation team and a panel of external reviewers. The evaluation is mainly based on project understanding, proposed approach, and relevant experience. After screening of the proposal, a short list of finalists will be invited to a video interview. See this year's timeline for specific dates.
