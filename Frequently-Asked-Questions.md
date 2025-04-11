@@ -19,7 +19,7 @@ Grant recipients receive a $10,000 USD stipend, mentorship, and public-facing op
 In 2024, the `pr05` Processing Foundation Software Development Grant runs **from July 1st - October 31st**. During this time, grantees are expected to work on their projects, and participate in mentorship sessions, town halls, and cohort check-ins.
 
 ## Can I apply if I am not based in the United States?
-Yes, the `pr05` Processing Foundation Software Development Grant is open to applicants worldwide. We encourage individuals from diverse regions and backgrounds to apply. All meetings will be held online and we will work to find times that best accommodate participants.
+Yes, the `pr05` Processing Foundation Software Development Grant is open to applicants worldwide. We encourage individuals from diverse regions and backgrounds to apply. All meetings will be held online and we will work to find times that best accommodate participants. As a U.S-based organization, please note that we are unable to accept application from residents of countries under U.S embargo.
 
 ## Can we apply as a collective?
 Unfortunately no, the `pr05` grant is only designed to support individual software developers.
