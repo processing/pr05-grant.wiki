@@ -28,7 +28,7 @@ Yes, the `pr05` Processing Foundation Software Development Grant is open to appl
 Unfortunately no, the `pr05` grant is only designed to support individual software developers.
 
 ## Should I apply?
-Absolutely! If you are interested in contributing to the Processing and p5.js ecosystems, we encourage you to apply. We are unable to provide personalized guidance on individual applications, but we welcome all who are motivated to participate.
+Absolutely! If you are interested in contributing to the Processing and p5.js ecosystems, we encourage you to apply. 
 
 ## I still have more questions!
 We welcome any questions you may have at grant@processingfoundation.org. 
