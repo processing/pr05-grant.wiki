@@ -12,3 +12,7 @@ Processing Foundation Grantees are expected to commit 200 hours to proposed proj
 - **Program End Date:** October 31st
 
 Agreement regarding additional schedules and milestones is to be decided upon between the Grantee and their mentor by the first week of the program. 
+
+### 2025 pr05 Project List
+
+TBD
