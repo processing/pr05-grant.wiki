@@ -1,7 +1,7 @@
 > [!NOTE]
 > This page features specific information about the 2025 edition of `pr05`. For more general information about `pr05`, see this wiki's [[home page|home]].
 
-We are excited to announce the second edition of pr05 (pronounced “pros”), a grant and mentorship initiative by the Processing Foundation. This program supports the professional growth of early to mid-career software developers through hands-on involvement in open-source projects.
+We are excited to announce the second edition of `pr05` (pronounced “pros”), a grant and mentorship initiative by the Processing Foundation. This program supports the professional growth of early to mid-career software developers through hands-on involvement in open-source projects.
 
 Participants will have the opportunity to contribute to software used by millions of creatives, artists, educators, and students worldwide while expanding their skills.
 
@@ -45,4 +45,4 @@ We ask participants to share monthly progress updates, along with a final report
 
 We invite grantees to connect with their cohort, offer mutual support, and take part in regular virtual meetings with their mentor throughout the program. Attendance is required by grantees at bi-monthly cohort meets, bi-monthly one-on-one mentor meetings, workshops, and town halls.
 
-All pr05 projects must be released as open-source under a Free Software license such as LGPL 2.1 or GPL 2.0. We may ask contributors to submit their work to repositories under the Processing Foundation organization on GitHub.
+All `pr05` projects must be released as open-source under a Free Software license such as LGPL 2.1 or GPL 2.0. We may ask contributors to submit their work to repositories under the Processing Foundation organization on GitHub.
