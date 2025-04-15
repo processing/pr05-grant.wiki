@@ -1,8 +1,8 @@
 # `pr05` = “Processing Foundation Software Development Grant”;
 
-Consider [joining our mailing list](https://processingfoundation.myflodesk.com/newslettersubscription) to be informed of future opportunities.
-
 The Processing Foundation Software Development Grant or `pr05` (pronounced “pros”) is a mentorship initiative by the Processing Foundation designed to support the professional growth of early to mid-career software developers through hands-on involvement in open-source projects. Participation in the program is entirely online and we invite developers from around the world to apply.
+
+Consider [joining our mailing list](https://processingfoundation.myflodesk.com/newslettersubscription) to be informed of future opportunities.
 
 <!--<img src="http://i.countdownmail.com/3968cd.gif" style="width:40%;" border="0" alt="countdownmail.com"/>-->
 
