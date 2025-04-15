@@ -31,3 +31,18 @@ Applicants must choose from a predefined list of projects that can be completed 
 
 ### Stipend
 The stipend for the 2025 `pr05` grant program is $10,000 USD. Payment of the stipend will be made in four installments: $2,500 USD paid at the start of your project, the remaining split throughout the program, and the remainder upon its completion. Full payment of the grant requires complete and active participation in the program, including cohort meetings, town halls, regular meetings with mentors, and successful evaluations.
+
+### Eligibility
+- Open to both U.S.-based and international applicants.
+- Applications are open to individuals only (groups, collectives, and organizations may not apply).
+- Each applicant may submit only one application.
+- Applicants must be at least 18 years old at the time of registration.
+- Applicants must have the legal right to work in their country of residence for the duration of the program.
+- Applicants must not reside in a country currently under a U.S. embargo.
+
+### Expectations
+We ask participants to share monthly progress updates, along with a final report and a wrap-up blog post documenting their work during the program. Additional documentation in other formats are also welcome (a series of video tutorials, a website, etc.) as desired by the grantee.
+
+We invite grantees to connect with their cohort, offer mutual support, and take part in regular virtual meetings with their mentor throughout the program. Attendance is required by grantees at bi-monthly cohort meets, bi-monthly one-on-one mentor meetings, workshops, and town halls.
+
+All pr05 projects must be released as open-source under a Free Software license such as LGPL 2.1 or GPL 2.0. We may ask contributors to submit their work to repositories under the Processing Foundation organization on GitHub.
