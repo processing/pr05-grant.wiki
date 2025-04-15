@@ -10,3 +10,5 @@ Processing Foundation Grantees are expected to commit 200 hours to proposed proj
 - **Program Kick-off:** July 1st 2024
 - **Mid-point check-in:** September 1st
 - **Program End Date:** October 31st
+
+Agreement regarding additional schedules and milestones is to be decided upon between the Grantee and their mentor by the first week of the program. 
