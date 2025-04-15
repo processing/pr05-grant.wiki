@@ -7,8 +7,6 @@ Participants will have the opportunity to contribute to software used by million
 
 In 2025, a total of three (3) candidates will be invited to join the `pr05` cohort. Selected candidates will receive a $10,000 grant to allow them to spend 200 hours over a period of 4 months on their contributions. 
 
-This year’s theme is "Building Bridges", with a focus on supporting interoperability across the [Processing](http://processing.org/) and [p5.js](http://p5js.org/) ecosystem and beyond. We have curated a list of three projects around that theme that candidates should pick from.
-
 Besides their technical contributions, grantees will join regular cohort meetings and town halls together with our 2025 Fellowship cohort.
 
 ### 2025 pr05 Program Timeline
@@ -25,7 +23,9 @@ Processing Foundation Grantees are expected to commit 200 hours to proposed proj
 Agreement regarding additional schedules and milestones is to be decided upon between the Grantee and their mentor by the first week of the program. 
 
 ### Project List
-Applicants must choose from a predefined list of projects that can be completed under mentorship. Each project will be mentored by a developer/contributor experienced in this specific area. The project list will be published closer to the start of the open call.
+This year’s theme is "Building Bridges", with a focus on supporting interoperability across the [Processing](http://processing.org/) and [p5.js](http://p5js.org/) ecosystem and beyond. We have curated a list of three projects around that theme that candidates should pick from. Each project will be mentored by a developer/contributor experienced in this specific area. 
+
+The project list will be published closer to the start of the open call.
 
 - TBD
 
