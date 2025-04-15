@@ -15,4 +15,4 @@ Agreement regarding additional schedules and milestones is to be decided upon be
 
 ### 2025 pr05 Project List
 
-TBD
+Applicants must choose from a predefined list of projects that can be completed under mentorship. Each project will be mentored by a developer/contributor experienced in this specific area. The project list will be published closer to the start of the open call.
