@@ -1,4 +1,4 @@
-This page features specific information about the 2025 program. For more general information about `pr05`, see this wiki's home page.
+This page features specific information about the 2025 program. For more general information about `pr05`, see this wiki's [[home page|home]].
 
 In 2025, a total of three (3) candidates will be invited to join the `pr05` cohort. Selected candidates will receive a $10,000 grant to allow them to spend 200 hours over a period of 4 months on their contributions. 
 
