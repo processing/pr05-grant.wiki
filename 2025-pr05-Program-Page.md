@@ -1,4 +1,6 @@
+This page features specific information about the 2025 program. For more general information about `pr05`, see this wiki's home page.
 
+In 2025, a total of three (3) candidates will be invited to join the `pr05` cohort. Selected candidates will receive a $10,000 grant to allow them to spend 200 hours over a period of 4 months on their contributions. 
 
 ### 2025 pr05 Program Timeline
 Processing Foundation Grantees are expected to commit 200 hours to proposed projects. All the work must be performed between July 1st and November 31st, 2025.
@@ -14,5 +16,7 @@ Processing Foundation Grantees are expected to commit 200 hours to proposed proj
 Agreement regarding additional schedules and milestones is to be decided upon between the Grantee and their mentor by the first week of the program. 
 
 ### 2025 pr05 Project List
-
 Applicants must choose from a predefined list of projects that can be completed under mentorship. Each project will be mentored by a developer/contributor experienced in this specific area. The project list will be published closer to the start of the open call.
+
+### Stipend
+The stipend for the 2025 `pr05` grant program is $10,000 USD. Payment of the stipend will be made in four installments: $2,500 USD paid at the start of your project, the remaining split throughout the program, and the remainder upon its completion. Full payment of the grant requires complete and active participation in the program, including cohort meetings, town halls, regular meetings with mentors, and successful evaluations.
