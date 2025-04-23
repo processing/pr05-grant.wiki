@@ -71,6 +71,10 @@ This project focuses on initiating the migration of the p5.js editor to TypeScri
 
 ---
 
+_Third project To be Confirmed_
+
+<!--
+
 ## Snapshot Testing for Processing and p5.js
 
 Visual regression tests help catch unintended changes by automatically comparing rendered images before and after changes to the rendering code. Though p5.js recently adopted visual tests (see the [p5.js documentation](https://github.com/processing/p5.js/blob/main/contributor_docs/unit_testing.md#visual-tests-in-p5js-20)) these tests are specific to p5.js and the testing system is not immediately reusable for Processing.
@@ -98,3 +102,5 @@ The testing approach should account for differences across platforms, browsers, 
 ### Desired Skills
 
 Java, JavaScript, GitHub Actions/Workflows
+
+-->
