@@ -23,7 +23,6 @@ Processing Foundation Grantees are expected to commit 200 hours to proposed proj
 Agreement regarding additional schedules and milestones is to be decided upon between the Grantee and their mentor by the first week of the program. 
 
 ### Project List
-This year’s theme is "Building Bridges", with a focus on supporting interoperability across the [Processing](http://processing.org/) and [p5.js](http://p5js.org/) ecosystem and beyond. We have curated a list of three projects around that theme that candidates should pick from. Each project will be mentored by a developer/contributor experienced in this specific area. 
 
 [[See the Project List|2025-pr05-Project-List]]
 
