@@ -1,3 +1,6 @@
+> [!NOTE]
+> For more general information about the program, see this wiki's [[home page|home]] and for information about this year's program, see the [[2025 pr05 Program Page|2025-pr05-Program-Page]]
+
 ## Desktop Support for p5.js via a New Processing Mode
 
 Help shape the future of creative coding by building a new p5.js mode for the Processing Development Environment (PDE). This project aims to bring full support for writing and running p5.js sketches directly inside the PDE, bridging the gap between web-based and desktop coding.
