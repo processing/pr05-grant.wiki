@@ -71,9 +71,7 @@ This project focuses on initiating the migration of the p5.js editor to TypeScri
 
 ---
 
-_Third project To be Confirmed_
 
-<!--
 
 ## Snapshot Testing for Processing and p5.js
 
@@ -103,4 +101,3 @@ The testing approach should account for differences across platforms, browsers, 
 
 Java, JavaScript, GitHub Actions/Workflows
 
--->
