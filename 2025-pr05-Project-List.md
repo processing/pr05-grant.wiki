@@ -1,5 +1,5 @@
 > [!NOTE]
-> For more general information about the program, see this wiki's [[home page|home]] and for information about this year's program, see the [[2025 pr05 Program Page|2025-pr05-Program-Page]]
+> For more information about this year's program, see the [[2025 pr05 Program Page|2025-pr05-Program-Page]]
 
 ## Desktop Support for p5.js via a New Processing Mode
 
