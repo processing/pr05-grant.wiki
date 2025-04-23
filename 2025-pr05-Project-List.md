@@ -1,7 +1,9 @@
 > [!NOTE]
 > For more information about this year's program, see the [[2025 pr05 Program Page|2025-pr05-Program-Page]]
 
-This year’s theme is "Building Bridges", with a focus on supporting interoperability across the [Processing](http://processing.org/) and [p5.js](http://p5js.org/) ecosystem and beyond. We have curated a list of three projects around that theme that candidates should pick from. Each project will be mentored by a developer/contributor experienced in this specific area. 
+This year’s theme is "Building Bridges", with a focus on supporting interoperability across the [Processing](http://processing.org/) and [p5.js](http://p5js.org/) ecosystem and beyond. We have curated a list of three projects around that theme. Each project will be mentored by a developer/contributor experienced in this specific area. 
+
+Applicants will have to pick one of the following projects.
 
 ## Desktop Support for p5.js via a New Processing Mode
 
