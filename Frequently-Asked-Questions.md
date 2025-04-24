@@ -22,7 +22,7 @@ The `pr05` Processing Foundation Software Development Grant lasts four months. D
 Yes, the `pr05` Processing Foundation Software Development Grant is open to applicants worldwide. We encourage individuals from diverse regions and backgrounds to apply. All meetings will be held online and we will work to find times that best accommodate participants. 
 
 > [!NOTE]
-> As a U.S-based organization, please note that we are unable to accept application from residents of countries under U.S embargo. You should also be legally allowed to work in your country of residence during for whole duration of the program.
+> As a U.S-based organization, please note that we are unable to accept application from residents of countries under U.S embargo. You should also be legally allowed to work in your country of residence for whole duration of the program.
 
 ## Can we apply as a collective?
 Only individual developers are eligible to apply. The `pr05` grant is intended to support solo software development work. If you're part of a team or collective, please refer to our [Fellowship program](https://processingfoundation.org/fellowships) instead.
