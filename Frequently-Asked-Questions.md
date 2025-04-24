@@ -16,7 +16,7 @@ The selection process for the `pr05` Program is based on a thorough review of al
 Grant recipients receive a $10,000 USD stipend, mentorship, and public-facing opportunities to showcase their work. They also gain access to the Processing Foundation's network of developers, artists, designers, activists, educators, engineers, researchers, and collectives to collaborate and exchange during and after the completion of their project.
 
 ## How long is the `pr05` Program?
-In 2024, the `pr05` Processing Foundation Software Development Grant runs **from July 1st - October 31st**. During this time, grantees are expected to work on their projects, and participate in mentorship sessions, town halls, and cohort check-ins.
+The `pr05` Processing Foundation Software Development Grant lasts four months. During this time, grantees are expected to work on their projects, and participate in mentorship sessions, town halls, and cohort check-ins.
 
 ## Can I apply if I am not based in the United States?
 Yes, the `pr05` Processing Foundation Software Development Grant is open to applicants worldwide. We encourage individuals from diverse regions and backgrounds to apply. All meetings will be held online and we will work to find times that best accommodate participants. 
@@ -25,7 +25,7 @@ Yes, the `pr05` Processing Foundation Software Development Grant is open to appl
 > As a U.S-based organization, please note that we are unable to accept application from residents of countries under U.S embargo.
 
 ## Can we apply as a collective?
-Unfortunately no, the `pr05` grant is only designed to support individual software developers.
+Only individual developers are eligible to apply. The `pr05` grant is intended to support solo software development work. If you're part of a team or collective, please refer to our [Fellowship program](https://processingfoundation.org/fellowships) instead.
 
 ## Should I apply?
 Absolutely! If you are interested in contributing to the Processing and p5.js ecosystems, we encourage you to apply. 
