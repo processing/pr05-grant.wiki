@@ -26,7 +26,7 @@ Agreement regarding additional schedules and milestones is to be decided upon be
 
 ### Project List
 
-[[See the Project List|2025-pr05-Project-List]]
+[[See the 2025 Project List|2025-pr05-Project-List]]
 
 ### Stipend
 The stipend for the 2025 `pr05` grant program is $10,000 USD. Payment of the stipend will be made in four installments: $2,500 USD paid at the start of your project, the remaining split throughout the program, and the remainder upon its completion. Full payment of the grant requires complete and active participation in the program, including cohort meetings, town halls, regular meetings with mentors, and successful evaluations.
