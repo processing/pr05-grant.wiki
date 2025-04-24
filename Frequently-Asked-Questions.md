@@ -30,8 +30,16 @@ Yes, the `pr05` Processing Foundation Software Development Grant is open to appl
 ## Can we apply as a collective?
 Only individual developers are eligible to apply. The `pr05` grant is intended to support solo software development work. If you're part of a team or collective, please refer to our [Fellowship program](https://processingfoundation.org/fellowships) instead.
 
+## What are you generally looking for in applications?
+We look at your understanding of the project, proposed approach, relevant experience, and how this opportunity fits into your broader career path. Take some time to research and understand the specific project you're applying for. We don’t expect you to have everything figured out, but showing that you’ve considered the project context and technical challenges, and offering your own understanding or perspective, is very valuable. If something in the brief doesn’t make sense, don’t hesitate to question or challenge it. Be as specific and personal as you can.
+
+## How important are past Git contributions?
+It helps insofar as it shows your understanding of the project, but it is not required. Some of our past grantees did not have a history of contributions to our repositories.
+
 ## Should I apply?
 Absolutely! If you are interested in contributing to the Processing and p5.js ecosystems, we encourage you to apply. 
 
 ## I still have more questions!
-We welcome any questions you may have at grant@processingfoundation.org. 
+For questions about applying to the 2025 program, please ask on the dedicated [forum thread](https://discourse.processing.org/t/open-call-for-2025-software-development-grant-pr05-building-bridges/46272).
+
+Outside of the application period, you can send an email to grant@processingfoundation.org. 
