@@ -1,3 +1,6 @@
+> [!NOTE]
+> For specific information about the 2025 program, see the [[2025 pr05 Program Page|2025-pr05-Program-Page]]
+
 ## Who can apply for the `pr05` grant?
 The `pr05` grant is open to early to mid-career coders, developers, or software engineers, interested in professional mentorship and the opportunity to collaborate and learn within a cohort of like-minded peers. We welcome applicants from all backgrounds, regardless of geographical location.
 
