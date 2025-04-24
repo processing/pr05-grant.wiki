@@ -1,5 +1,5 @@
 > [!TIP]
-> For information about this year's program, see the [[2025 pr05 program page|2025-pr05-Program-Page]].
+> For information about this year's program, see the `pr05` [[2025 program page|2025-pr05-Program-Page]] and [[2025 project list|2025-pr05-Project-List]]
 
 # `pr05` = “Processing Foundation Software Development Grant”;
 
