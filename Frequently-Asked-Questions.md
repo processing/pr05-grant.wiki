@@ -34,7 +34,7 @@ Only individual developers are eligible to apply. The `pr05` grant is intended t
 We look at your understanding of the project, proposed approach, relevant experience, and how this opportunity fits into your broader career path. Take some time to research and understand the specific project you're applying for. We don’t expect you to have everything figured out, but showing that you’ve considered the project context and technical challenges, and offering your own understanding or perspective, is very valuable. If something in the brief doesn’t make sense, don’t hesitate to question or challenge it. Be as specific and personal as you can.
 
 ## How important are past Git contributions?
-It helps insofar as it shows your understanding of the project, but it is not required. Some of our past grantees did not have a history of contributions to our repositories.
+They're helpful if they show that you’ve taken time to understand the project, but they’re not required. Some of our past grantees had no prior contributions to our repositories. Set up the project locally, explore the codebase, try things out, and get familiar with how things work, but don’t feel pressured to submit pull requests just for the sake of it.
 
 ## Should I apply?
 Absolutely! If you are interested in contributing to the Processing and p5.js ecosystems, we encourage you to apply. 
