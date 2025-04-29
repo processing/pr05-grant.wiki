@@ -36,6 +36,9 @@ We look at your understanding of the project, proposed approach, relevant experi
 ## How important are past Git/GitHub contributions?
 It is helpful, but not required. Some of our past grantees had no prior contributions or even a GitHub account. Contributions to our projects can be helpful if they show that you’ve taken time to understand the context, but demonstrating your expertise in your application is more important. Set up the project locally, explore the codebase, try things out, and get familiar with how things work, but don’t feel pressured to submit pull requests just for the sake of it.
 
+## Can I apply to multiple projects?
+To keep things fair for everyone, we ask that each person submit only one application. If you're deciding between projects, we recommend applying to the one where you feel your experience is the strongest.
+
 ## Should I apply?
 Absolutely! If you are interested in contributing to the Processing and p5.js ecosystems, we encourage you to apply. 
 
