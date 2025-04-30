@@ -12,7 +12,7 @@ Besides their technical contributions, grantees will join regular cohort meeting
 ### 2025 pr05 Program Timeline
 Processing Foundation Grantees are expected to commit 200 hours to proposed projects. All the work must be performed between July 1st and November 31st, 2025.
 
-- **April 24th:** Info Session #1 ([Register here](https://tinyurl.com/pr05-infosession)) (9am PST | 12pm EST | 6pm CEST | 9:30pm IST)
+- **April 24th:** Info Session #1 ([Watch the recording](https://us06web.zoom.us/rec/share/XzxnD4DMUb7bjy7QkNrIexL26mqXg-fRYAV_D5mKILwj9vyIfqKa4_isGEuDxZtZ.11I4aCobOpWzbxZx?startTime=1745510407000)) | Passcode: k2CUe**c
 - **May 1st:** Applications Open
 - **May 10th**: Info Session #2 (6am PST | 9am EST | 3pm CEST | 6:30pm IST)
 - **May 31st:** Applications Close
