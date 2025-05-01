@@ -3,6 +3,8 @@
 
 We are excited to announce the second edition of `pr05` (pronounced “pros”), a grant and mentorship initiative by the Processing Foundation. This program supports the professional growth of early to mid-career software developers through hands-on involvement in open-source projects.
 
+➡️ [Apply here](https://docs.google.com/forms/d/e/1FAIpQLSeFDPAi7RXehwOqdUFyE1PZIaLYyyegi26qIgGhHvsjcKabJw/viewform)
+
 Participants will have the opportunity to contribute to software used by millions of creatives, artists, educators, and students worldwide while expanding their skills.
 
 In 2025, a total of three (3) candidates will be invited to join the `pr05` cohort. Selected candidates will receive a $10,000 grant to allow them to spend 200 hours over a period of 4 months on their contributions. 
