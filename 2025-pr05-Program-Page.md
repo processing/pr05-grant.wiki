@@ -16,7 +16,7 @@ Processing Foundation Grantees are expected to commit 200 hours to proposed proj
 
 - **April 24th:** Info Session #1 ([Watch the recording](https://us06web.zoom.us/rec/share/XzxnD4DMUb7bjy7QkNrIexL26mqXg-fRYAV_D5mKILwj9vyIfqKa4_isGEuDxZtZ.11I4aCobOpWzbxZx?startTime=1745510407000)) | Passcode: k2CUe**c
 - **May 1st:** Applications Open
-- **May 10th**: Info Session #2 (6am PST | 9am EST | 3pm CEST | 6:30pm IST)
+- **May 10th**: Info Session #2 ([register](https://us06web.zoom.us/webinar/register/WN_cqgvHeS4T4SeY91_NHeImA#/registration)) (6am PST | 9am EST | 3pm CEST | 6:30pm IST)
 - **May 31st:** Applications Close
 - **Week of June 16th:** Semi-Finalist Interviews
 - **Week of June 23rd:** Selected Participants Announced
