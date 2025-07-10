@@ -20,8 +20,8 @@ Projects are featured on the Processing Foundation’s website, with the grantee
 ### Mentorship
 Mentors are assigned to each Grantee. Mentors are experienced software professionals and/or core contributors from the Processing and p5.js communities. The role of mentors is to provide guidance (creative, technical, and professional), as well as serve as an advocate for the grantee’s work. Grantees are expected to participate in regular virtual meetings with their mentor. Mentors will also be responsible for evaluating the work done by their mentee at the mid-point and at the end of the program.
 
-### Town halls
-Throughout the program, monthly meetings guided by invited experts. These sessions are meant to expand participants' understanding of the broader context in which their technical work resides, ensuring they are well-rounded in both their coding abilities and their comprehension of the ethical and operational frameworks of the software. Town halls are hosted together with our partner program the Processing Fellowship.
+### Processing Foundation Labs
+Throughout the program, monthly meetings guided by invited experts. These sessions are meant to expand participants' understanding of the broader context in which their technical work resides, ensuring they are well-rounded in both their coding abilities and their comprehension of the ethical and operational frameworks of the software. Labs are hosted together with our partner program the Processing Fellowship.
 
 ### About the Processing Foundation
 The Processing Foundation is a 501(c)(3) non-profit organization established in 2012. We cultivate creative coding software and communities to empower learners, coders, and artists to shape equitable digital futures. To read more about our mission, visit [processingfoundation.org](http://processingfoundation.org). To learn about our activities, go to [processingfoundation.report](https://processingfoundation.report/).
